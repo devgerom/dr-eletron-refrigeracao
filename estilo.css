@@ -59,6 +59,12 @@ header .container {
     border-radius: 50%;
 }
 
+.icone-gree {
+    justify-content: center;
+    align-content: center;
+    align-items: center;    
+}
+
 .img-gree {
     display: flex;
     margin: 0 auto;
@@ -179,8 +185,11 @@ header .container {
 }
 
 .credencial-icon {
+    padding: 5px;
+    margin-right: 5px;
     font-size: 2rem;
-    min-width: 50px;
+    min-width: 15px;
+    max-width: 30px;
 }
 
 .credencial-texto h3 {
